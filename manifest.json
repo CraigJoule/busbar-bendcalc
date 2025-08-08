@@ -1,0 +1,16 @@
+
+{
+  "name": "Busbar BendCalc",
+  "short_name": "BendCalc",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Calculate copper busbar bending lengths",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

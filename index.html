@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busbar BendCalc</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Busbar BendCalc</h1>
+        <label>Bend Radius (mm): <input type="number" id="radius" value="10"></label>
+        <label>K-Factor: <input type="number" step="0.01" id="kfactor" value="0.33"></label>
+        <div id="bends"></div>
+        <button onclick="addBend()">+ Add Bend</button>
+        <button onclick="calculate()">Calculate</button>
+        <div id="result"></div>
+    </div>
+</body>
+</html>
